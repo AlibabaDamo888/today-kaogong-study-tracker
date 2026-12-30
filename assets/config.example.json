@@ -1,0 +1,20 @@
+{
+  "_comment": "复制此文件为项目根目录下的 config.json，按需填写。未启用的功能不影响其他功能。图片识别使用宿主 agent 自己的多模态模型，这里不需要配置。",
+
+  "feishu_doc": {
+    "enabled": false,
+    "app_id": "",
+    "app_secret": "",
+    "doc_url": "",
+    "domain": "feishu",
+    "_how_to": [
+      "1. open.feishu.cn → 创建企业自建应用，记下 App ID / App Secret",
+      "2. 权限管理里开通：docx:document、docs:document.media:upload（或 drive:drive）；用知识库链接还需要 wiki:wiki:readonly",
+      "3. 版本管理与发布 → 创建版本并发布（不发布，权限不生效）",
+      "4. 新建一篇飞书文档（链接里是 /docx/ 或 /wiki/），把链接整个粘贴到 doc_url",
+      "5. 打开这篇文档 → 右上角「…」→「添加文档应用」→ 选中你的应用，给可编辑权限",
+      "6. 运行 node scripts/feishu_doc.js --check 检查是否配置成功",
+      "国际版 Lark 用户把 domain 改成 lark"
+    ]
+  }
+}
